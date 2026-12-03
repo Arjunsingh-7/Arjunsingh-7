@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=ARJUN%20SINGH&fontSize=60&color=0:090014,50:32105E,100:7C3AED&stroke=7C3AED&fontColor=FFFFFF&animation=fadeIn&desc=BUILD%20%E2%80%A2%20LEARN%20%E2%80%A2%20INNOVATE&descSize=16&descAlignY=72" width="100%" alt="Arjun Singh"/>
 
@@ -18,6 +17,8 @@
 
 ## `$ whoami`
 
+<img align="right" src="https://raw.githubusercontent.com/Arjunsingh-7/Arjunsingh-7/main/Assets/coding.gif.gif" width="300" alt="Arjun coding animation"/>
+
 Hey, I'm **Arjun Singh** 👋
 
 A developer with a background in **Artificial Intelligence & Data Science**, passionate about backend engineering, full-stack development, and building AI-powered applications.
@@ -29,6 +30,8 @@ I enjoy turning ideas into working products — designing APIs, working with dat
 - ⚛️ Also working with: **React · Next.js · TypeScript**
 - 🤖 Exploring: **Generative AI · LLMs · Voice AI**
 - 🧩 Interested in: **System Design · Microservices · Cloud Computing**
+
+<br clear="right"/>
 
 ---
 
@@ -57,7 +60,7 @@ A glimpse of what I'm working on:
 - 🧠 **CRM TaskFlow AI** — CRM, project management, real-time collaboration, and AI insights.
 - ♻️ **Waste Wizard** — IoT-based smart waste management.
 
-Explore: [All repositories](https://github.com/Arjunsingh-7?tab=repositories)
+[Explore all repositories →](https://github.com/Arjunsingh-7?tab=repositories)
 
 ---
 
