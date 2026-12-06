@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="208" viewBox="0 0 860 208" role="img" aria-label="Arjun Singh — tech stack">
+<title>Arjun Singh — tech stack</title>
+<defs>
+<linearGradient id="sx-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0014"/><stop offset="1" stop-color="#14002b"/></linearGradient>
+<clipPath id="sx-clip"><rect width="860" height="208" rx="14"/></clipPath>
+
+</defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.sx-chip{opacity:0;animation:sx-in .5s ease forwards,sx-float 3s ease-in-out infinite}
+@keyframes sx-in{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
+@keyframes sx-float{0%,100%{opacity:1;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
+.sx-chip{transform-box:fill-box;transform-origin:center}
+</style>
+<rect width="860" height="208" rx="14" fill="url(#sx-bg)"/>
+<g clip-path="url(#sx-clip)">
+<text x="32" y="34" font-size="16" font-weight="700" fill="#fdf4ff">Tools I use every day</text><g class="sx-chip" style="animation-delay:0.00s,0.00s">
+<rect x="45.10000000000002" y="52" width="126" height="34" rx="17" fill="#ff2bd6" fill-opacity=".12" stroke="#ff2bd6" stroke-opacity=".55"/>
+<circle cx="65.10000000000002" cy="69" r="9" fill="#ff2bd6"/><text x="65.10000000000002" y="73" text-anchor="middle" font-size="10" font-weight="800" fill="#0a0014">TY</text>
+<text x="81.10000000000002" y="74" font-size="13.5" font-weight="600" fill="#fdf4ff">TypeScript</text></g><g class="sx-chip" style="animation-delay:0.07s,0.37s">
+<rect x="181.10000000000002" y="52" width="126" height="34" rx="17" fill="#00f0ff" fill-opacity=".12" stroke="#00f0ff" stroke-opacity=".55"/>
+<circle cx="201.10000000000002" cy="69" r="9" fill="#00f0ff"/><text x="201.10000000000002" y="73" text-anchor="middle" font-size="10" font-weight="800" fill="#0a0014">JA</text>
+<text x="217.10000000000002" y="74" font-size="13.5" font-weight="600" fill="#fdf4ff">JavaScript</text></g><g class="sx-chip" style="animation-delay:0.14s,0.74s">
+<rect x="317.1" y="52" width="76.8" height="34" rx="17" fill="#faff00" fill-opacity=".12" stroke="#faff00" stroke-opacity=".55"/>
+<circle cx="337.1" cy="69" r="9" fill="#faff00"/><text x="337.1" y="73" text-anchor="middle" font-size="10" font-weight="800" fill="#0a0014">JA</text>
+<text x="353.1" y="74" font-size="13.5" font-weight="600" fill="#fdf4ff">Java</text></g><g class="sx-chip" style="animation-delay:0.21s,1.11s">
+<rect x="403.90000000000003" y="52" width="93.19999999999999" height="34" rx="17" fill="#ff2bd6" fill-opacity=".12" stroke="#ff2bd6" stroke-opacity=".55"/>
+<circle cx="423.90000000000003" cy="69" r="9" fill="#ff2bd6"/><text x="423.90000000000003" y="73" text-anchor="middle" font-size="10" font-weight="800" fill="#0a0014">PY</text>
+<text x="439.90000000000003" y="74" font-size="13.5" font-weight="600" fill="#fdf4ff">Python</text></g><g class="sx-chip" style="animation-delay:0.28s,1.48s">
+<rect x="507.1" y="52" width="85" height="34" rx="17" fill="#00f0ff" fill-opacity=".12" stroke="#00f0ff" stroke-opacity=".55"/>
+<circle cx="527.1" cy="69" r="9" fill="#00f0ff"/><text x="527.1" y="73" text-anchor="middle" font-size="10" font-weight="800" fill="#0a0014">RE</text>
+<text x="543.1" y="74" font-size="13.5" font-weight="600" fill="#fdf4ff">React</text></g><g class="sx-chip" style="animation-delay:0.35s,1.85s">
+<rect x="602.1" y="52" width="101.39999999999999" height="34" rx="17" fill="#faff00" fill-opacity=".12" stroke="#faff00" stroke-opacity=".55"/>
+<circle cx="622.1" cy="69" r="9" fill="#faff00"/><text x="622.1" y="73" text-anchor="middle" font-size="10" font-weight="800" fill="#0a0014">NE</text>
+<text x="638.1" y="74" font-size="13.5" font-weight="600" fill="#fdf4ff">Next.js</text></g><g class="sx-chip" style="animation-delay:0.42s,2.22s">
+<rect x="713.5" y="52" width="101.39999999999999" height="34" rx="17" fill="#ff2bd6" fill-opacity=".12" stroke="#ff2bd6" stroke-opacity=".55"/>
+<circle cx="733.5" cy="69" r="9" fill="#ff2bd6"/><text x="733.5" y="73" text-anchor="middle" font-size="10" font-weight="800" fill="#0a0014">NO</text>
+<text x="749.5" y="74" font-size="13.5" font-weight="600" fill="#fdf4ff">Node.js</text></g><g class="sx-chip" style="animation-delay:0.49s,2.59s">
+<rect x="80.30000000000007" y="98" width="134.2" height="34" rx="17" fill="#00f0ff" fill-opacity=".12" stroke="#00f0ff" stroke-opacity=".55"/>
+<circle cx="100.30000000000007" cy="115" r="9" fill="#00f0ff"/><text x="100.30000000000007" y="119" text-anchor="middle" font-size="10" font-weight="800" fill="#0a0014">SP</text>
+<text x="116.30000000000007" y="120" font-size="13.5" font-weight="600" fill="#fdf4ff">Spring Boot</text></g><g class="sx-chip" style="animation-delay:0.56s,2.96s">
+<rect x="224.50000000000006" y="98" width="126" height="34" rx="17" fill="#faff00" fill-opacity=".12" stroke="#faff00" stroke-opacity=".55"/>
+<circle cx="244.50000000000006" cy="115" r="9" fill="#faff00"/><text x="244.50000000000006" y="119" text-anchor="middle" font-size="10" font-weight="800" fill="#0a0014">PO</text>
+<text x="260.50000000000006" y="120" font-size="13.5" font-weight="600" fill="#fdf4ff">PostgreSQL</text></g><g class="sx-chip" style="animation-delay:0.63s,0.33s">
+<rect x="360.50000000000006" y="98" width="85" height="34" rx="17" fill="#ff2bd6" fill-opacity=".12" stroke="#ff2bd6" stroke-opacity=".55"/>
+<circle cx="380.50000000000006" cy="115" r="9" fill="#ff2bd6"/><text x="380.50000000000006" y="119" text-anchor="middle" font-size="10" font-weight="800" fill="#0a0014">MY</text>
+<text x="396.50000000000006" y="120" font-size="13.5" font-weight="600" fill="#fdf4ff">MySQL</text></g><g class="sx-chip" style="animation-delay:0.70s,0.70s">
+<rect x="455.50000000000006" y="98" width="93.19999999999999" height="34" rx="17" fill="#00f0ff" fill-opacity=".12" stroke="#00f0ff" stroke-opacity=".55"/>
+<circle cx="475.50000000000006" cy="115" r="9" fill="#00f0ff"/><text x="475.50000000000006" y="119" text-anchor="middle" font-size="10" font-weight="800" fill="#0a0014">DO</text>
+<text x="491.50000000000006" y="120" font-size="13.5" font-weight="600" fill="#fdf4ff">Docker</text></g><g class="sx-chip" style="animation-delay:0.77s,1.07s">
+<rect x="558.7" y="98" width="93.19999999999999" height="34" rx="17" fill="#faff00" fill-opacity=".12" stroke="#faff00" stroke-opacity=".55"/>
+<circle cx="578.7" cy="115" r="9" fill="#faff00"/><text x="578.7" y="119" text-anchor="middle" font-size="10" font-weight="800" fill="#0a0014">WE</text>
+<text x="594.7" y="120" font-size="13.5" font-weight="600" fill="#fdf4ff">WebRTC</text></g><g class="sx-chip" style="animation-delay:0.84s,1.44s">
+<rect x="661.9" y="98" width="117.8" height="34" rx="17" fill="#ff2bd6" fill-opacity=".12" stroke="#ff2bd6" stroke-opacity=".55"/>
+<circle cx="681.9" cy="115" r="9" fill="#ff2bd6"/><text x="681.9" y="119" text-anchor="middle" font-size="10" font-weight="800" fill="#0a0014">RE</text>
+<text x="697.9" y="120" font-size="13.5" font-weight="600" fill="#fdf4ff">REST APIs</text></g><g class="sx-chip" style="animation-delay:0.91s,1.81s">
+<rect x="215.6" y="144" width="126" height="34" rx="17" fill="#00f0ff" fill-opacity=".12" stroke="#00f0ff" stroke-opacity=".55"/>
+<circle cx="235.6" cy="161" r="9" fill="#00f0ff"/><text x="235.6" y="165" text-anchor="middle" font-size="10" font-weight="800" fill="#0a0014">GE</text>
+<text x="251.6" y="166" font-size="13.5" font-weight="600" fill="#fdf4ff">Gemini API</text></g><g class="sx-chip" style="animation-delay:0.98s,2.18s">
+<rect x="351.6" y="144" width="126" height="34" rx="17" fill="#faff00" fill-opacity=".12" stroke="#faff00" stroke-opacity=".55"/>
+<circle cx="371.6" cy="161" r="9" fill="#faff00"/><text x="371.6" y="165" text-anchor="middle" font-size="10" font-weight="800" fill="#0a0014">CL</text>
+<text x="387.6" y="166" font-size="13.5" font-weight="600" fill="#fdf4ff">Claude API</text></g><g class="sx-chip" style="animation-delay:1.05s,2.55s">
+<rect x="487.6" y="144" width="76.8" height="34" rx="17" fill="#ff2bd6" fill-opacity=".12" stroke="#ff2bd6" stroke-opacity=".55"/>
+<circle cx="507.6" cy="161" r="9" fill="#ff2bd6"/><text x="507.6" y="165" text-anchor="middle" font-size="10" font-weight="800" fill="#0a0014">HT</text>
+<text x="523.6" y="166" font-size="13.5" font-weight="600" fill="#fdf4ff">HTML</text></g><g class="sx-chip" style="animation-delay:1.12s,2.92s">
+<rect x="574.4" y="144" width="70" height="34" rx="17" fill="#00f0ff" fill-opacity=".12" stroke="#00f0ff" stroke-opacity=".55"/>
+<circle cx="594.4" cy="161" r="9" fill="#00f0ff"/><text x="594.4" y="165" text-anchor="middle" font-size="10" font-weight="800" fill="#0a0014">CS</text>
+<text x="610.4" y="166" font-size="13.5" font-weight="600" fill="#fdf4ff">CSS</text></g>
+
+</g>
+<rect x=".5" y=".5" width="859" height="207" rx="13.5" fill="none" stroke="#3b0f6b" stroke-opacity=".9"/>
+</svg>

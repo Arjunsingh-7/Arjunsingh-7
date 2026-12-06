@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="236" viewBox="0 0 860 236" role="img" aria-label="About Arjun Singh">
+<title>About Arjun Singh</title>
+<defs>
+<linearGradient id="ab-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0014"/><stop offset="1" stop-color="#14002b"/></linearGradient>
+<clipPath id="ab-clip"><rect width="860" height="236" rx="14"/></clipPath>
+
+</defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.ab-in{opacity:0;animation:ab-up .6s ease forwards}@keyframes ab-up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.ab-dot{animation:ab-p 1.6s ease-in-out infinite}@keyframes ab-p{50%{opacity:.3}}
+</style>
+<rect width="860" height="236" rx="14" fill="url(#ab-bg)"/>
+<g clip-path="url(#ab-clip)">
+<text x="32" y="38" font-size="16" font-weight="700" fill="#fdf4ff">About me</text>
+<text class="ab-in" style="animation-delay:0.1s" x="32" y="70" font-size="14.5" fill="#fdf4ff">I build full-stack AI products end to end: voice agents, legal tech,</text><text class="ab-in" style="animation-delay:0.2s" x="32" y="90" font-size="14.5" fill="#fdf4ff">CRMs and WhatsApp automation. Small, useful work over vague claims.</text>
+<g class="ab-in" style="animation-delay:0.4s"><circle class="ab-dot" style="animation-delay:0s" cx="40" cy="122" r="4" fill="#ff2bd6"/><text x="54" y="126" font-size="13.5" fill="#c4a8e0">Shipping AI SaaS with TypeScript, Next.js and Spring Boot</text></g><g class="ab-in" style="animation-delay:0.52s"><circle class="ab-dot" style="animation-delay:0.3s" cx="40" cy="148" r="4" fill="#00f0ff"/><text x="54" y="152" font-size="13.5" fill="#c4a8e0">Building voice + chat agents on Gemini and Claude</text></g><g class="ab-in" style="animation-delay:0.64s"><circle class="ab-dot" style="animation-delay:0.6s" cx="40" cy="174" r="4" fill="#faff00"/><text x="54" y="178" font-size="13.5" fill="#c4a8e0">239 contributions in the last year</text></g><g class="ab-in" style="animation-delay:0.76s"><circle class="ab-dot" style="animation-delay:0.8999999999999999s" cx="40" cy="200" r="4" fill="#ff2bd6"/><text x="54" y="204" font-size="13.5" fill="#c4a8e0">Based in Gurugram, open to freelance work</text></g>
+
+</g>
+<rect x=".5" y=".5" width="859" height="235" rx="13.5" fill="none" stroke="#3b0f6b" stroke-opacity=".9"/>
+</svg>

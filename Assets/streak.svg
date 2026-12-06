@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="180" viewBox="0 0 860 180" role="img" aria-label="Arjun Singh — contribution streak">
+<title>Arjun Singh — contribution streak</title>
+<defs>
+<linearGradient id="sk-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0014"/><stop offset="1" stop-color="#14002b"/></linearGradient>
+<clipPath id="sk-clip"><rect width="860" height="180" rx="14"/></clipPath>
+<linearGradient id="sk-fire" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff2bd6"/><stop offset="1" stop-color="#faff00"/></linearGradient>
+</defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.sk-flame{transform-origin:430px 36px;animation:sk-flick 1.1s ease-in-out infinite alternate}
+@keyframes sk-flick{0%{transform:scale(1,1) skewX(0)}50%{transform:scale(1.06,.94) skewX(4deg)}100%{transform:scale(.95,1.08) skewX(-4deg)}}
+.sk-in{opacity:0;animation:sk-up .7s ease forwards}@keyframes sk-up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.sk-ring{stroke-dasharray:6 8;animation:sk-rot 10s linear infinite;transform-origin:430px 80px}@keyframes sk-rot{to{transform:rotate(360deg)}}
+</style>
+<rect width="860" height="180" rx="14" fill="url(#sk-bg)"/>
+<g clip-path="url(#sk-clip)">
+<g class="sk-in" style="animation-delay:0s">
+<text x="143" y="92" text-anchor="middle" font-size="32" font-weight="800" fill="#fdf4ff">239</text>
+<text x="143" y="122" text-anchor="middle" font-size="14" font-weight="700" fill="#fdf4ff">Total contributions</text>
+<text x="143" y="140" text-anchor="middle" font-size="11.5" fill="#c4a8e0">last 12 months</text></g><g class="sk-in" style="animation-delay:.15s">
+<circle cx="430" cy="80" r="44" fill="#ff2bd6" fill-opacity=".08"/>
+<circle class="sk-ring" cx="430" cy="80" r="44" fill="none" stroke="#ff2bd6" stroke-width="3"/>
+<g class="sk-flame"><path transform="translate(430 38) scale(.6)" d="M0 -48 C16 -32 12 -22 6 -14 C14 -18 18 -26 18 -32 C30 -16 22 0 0 0 C-22 0 -26 -20 -12 -32 C-12 -24 -8 -20 -4 -18 C-10 -30 -6 -40 0 -48Z" fill="url(#sk-fire)"/></g>
+<text x="430" y="93" text-anchor="middle" font-size="34" font-weight="800" fill="#ff2bd6">4</text>
+<text x="430" y="146" text-anchor="middle" font-size="14" font-weight="700" fill="#fdf4ff">Current streak</text>
+<text x="430" y="164" text-anchor="middle" font-size="11.5" fill="#c4a8e0">days in a row</text></g><g class="sk-in" style="animation-delay:0.3s">
+<text x="717" y="92" text-anchor="middle" font-size="32" font-weight="800" fill="#fdf4ff">5</text>
+<text x="717" y="122" text-anchor="middle" font-size="14" font-weight="700" fill="#fdf4ff">Longest streak</text>
+<text x="717" y="140" text-anchor="middle" font-size="11.5" fill="#c4a8e0">best day: 20</text></g>
+<line x1="287" y1="44" x2="287" y2="140" stroke="#3b0f6b"/><line x1="574" y1="44" x2="574" y2="140" stroke="#3b0f6b"/>
+
+</g>
+<rect x=".5" y=".5" width="859" height="179" rx="13.5" fill="none" stroke="#3b0f6b" stroke-opacity=".9"/>
+</svg>

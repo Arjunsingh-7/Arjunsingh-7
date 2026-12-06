@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="107" height="34" viewBox="0 0 107 34" role="img" aria-label="Hire me">
+<title>Hire me</title>
+<defs>
+<linearGradient id="bd-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0014"/><stop offset="1" stop-color="#14002b"/></linearGradient>
+<clipPath id="bd-clip"><rect width="107" height="34" rx="17"/></clipPath>
+<linearGradient id="bd-g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.bd-s{animation:bd-s 3s ease-in-out infinite}@keyframes bd-s{0%,60%{transform:translateX(-80px)}100%{transform:translateX(147px)}}
+</style>
+<rect width="107" height="34" rx="17" fill="#0a0014"/>
+<g clip-path="url(#bd-clip)">
+<circle cx="17" cy="17" r="11" fill="#ff2bd6"/><text x="17" y="21" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0a0014">★</text>
+<text x="36" y="22" font-size="13" font-weight="700" fill="#fdf4ff">Hire me</text>
+<rect class="bd-s" x="0" y="0" width="50" height="34" fill="url(#bd-g)"/>
+
+</g>
+<rect x=".5" y=".5" width="106" height="33" rx="16.5" fill="none" stroke="#3b0f6b" stroke-opacity=".9"/>
+</svg>
