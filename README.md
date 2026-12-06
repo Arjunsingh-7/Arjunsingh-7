@@ -1,43 +1,47 @@
-## Selected work
-
 <div align="center">
+  <img src="./assets/skyline.svg" width="100%" alt="Arjun Singh: my last 52 weeks of GitHub contributions as a neon night city, one tower per week" />
+</div>
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=arjunsingh-7"><img src="https://www.gitskins.com/api/section/hero?username=arjunsingh-7&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F201425623%3Fu%3D0b6faeae7285e26b7151bd7820f2073973966daf%26v%3D4" alt="arjunsingh-7 hero visual" /></a>
+  <a href="https://github.com/Arjunsingh-7"><img src="./assets/badge-github.svg" height="34" alt="GitHub" /></a>
+  <!-- Add your email to show a Hire me badge:
+  <a href="mailto:you@example.com"><img src="./assets/badge-hire.svg" height="34" alt="Hire me" /></a>
+  -->
 </p>
-
-<p><b>Freelance developer or consultant</b></p>
-
-</div>
 
 ## The idea behind the work
 
-> 👋 Hi, I'm Arjun, 💻 Building cool stuff with Python • React • AI | 🚀 Curious mind learning every day | 🌱 Let’s innovate!
-
-- 📍 Based in **Gurugram**
-- 👥 **3** followers · **1** following
-
-*Small, useful work over vague claims.*
+<img src="./assets/about.svg" width="100%" alt="About Arjun: full-stack AI products, voice agents, legal tech, CRMs and WhatsApp automation. Based in Gurugram." />
 
 ## Case studies
 
-<table>
-<tr><td width="32%"><b><a href="https://github.com/Arjunsingh-7/CRM-TaskFlow">CRM-TaskFlow</a></b></td><td>AI-powered CRM &amp; Task Management platform built with Spring Boot, React.js &amp; PostgreSQL featuring JWT auth, real-time chat, AI assistance, and team collaboration.<br/><sub>JavaScript · 1 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/Arjunsingh-7/SWC">SWC</a></b></td><td>Full-scale Next.js agency platform with 100+ service, location, and insight pages, Motion-powered carousels &amp; transitions, interactive India/world maps, free marketing tools, and automated SEO sitemaps.<br/><sub>TypeScript · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/Arjunsingh-7/VoiceCallingAgent">VoiceCallingAgent</a></b></td><td>Full-stack AI voice agent SaaS for inbound/outbound calling, live WebRTC test calls, knowledge-base Q&amp;A, appointment booking, prepaid wallet billing, and tenant-isolated CRM. Along with super admin panel through which we can handle backend work .<br/><sub>TypeScript · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/Arjunsingh-7/Real-Time-Vakil-Ai">Real-Time-Vakil-Ai</a></b></td><td>Full-stack AI legal workspace for Indian law practice: Ask AI, statute &amp; judgment research, bilingual legal drafting, Aadhaar e-Sign, case diary, and automated legal updates.<br/><sub>TypeScript · 0 stars</sub></td></tr>
-</table>
+<a href="https://github.com/Arjunsingh-7?tab=repositories"><img src="./assets/projects.svg" width="100%" alt="Featured projects: VoiceCallingAgent, Real-Time-Vakil-Ai, WaBridge, SWC, CRM-TaskFlow, Smart-Waste-Management-System" /></a>
+
+<p align="center">
+  <a href="https://github.com/Arjunsingh-7/VoiceCallingAgent">VoiceCallingAgent</a> ·
+  <a href="https://github.com/Arjunsingh-7/Real-Time-Vakil-Ai">Real-Time-Vakil-Ai</a> ·
+  <a href="https://github.com/Arjunsingh-7/WaBridge">WaBridge</a> ·
+  <a href="https://github.com/Arjunsingh-7/SWC">SWC</a> ·
+  <a href="https://github.com/Arjunsingh-7/CRM-TaskFlow">CRM-TaskFlow</a> ·
+  <a href="https://github.com/Arjunsingh-7/Smart-Waste-Management-System">Smart-Waste-Management-System</a>
+</p>
 
 ## Creative toolkit
 
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) `PowerShell` `Dockerfile` `Batchfile`
+<img src="./assets/stack.svg" width="100%" alt="Tools: TypeScript, JavaScript, Java, Python, React, Next.js, Node.js, Spring Boot, PostgreSQL, MySQL, Docker, WebRTC, REST APIs, Gemini API, Claude API, HTML, CSS" />
+
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/languages.svg" width="100%" alt="Languages: TypeScript 68.6%, JavaScript 18.3%, Java 9.8%" /></td>
+    <td width="50%"><img src="./assets/streak.svg" width="100%" alt="239 contributions in the last year" /></td>
+  </tr>
+</table>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Make something memorable
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=arjunsingh-7&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F201425623%3Fu%3D0b6faeae7285e26b7151bd7820f2073973966daf%26v%3D4" alt="arjunsingh-7 social visual" />
+  Building something with AI, voice or automation? Let's talk.<br/>
+  <a href="https://github.com/Arjunsingh-7">github.com/Arjunsingh-7</a>
 </p>
-
-<a href="https://github.com/arjunsingh-7">GitHub</a>
-
-<p align="center"><sub>Arjun Singh · Creative portfolio generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=arjunsingh-7">GitSkins</a></sub></p>
