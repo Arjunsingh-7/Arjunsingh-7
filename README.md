@@ -1,21 +1,18 @@
 <div align="center">
-  <img src="./assets/skyline.svg" width="100%" alt="Arjun Singh: my last 52 weeks of GitHub contributions as a neon night city, one tower per week" />
+  <img src="./Assets/skyline.svg" width="100%" alt="Arjun Singh: my last 52 weeks of GitHub contributions as a neon night city, one tower per week" />
 </div>
 
 <p align="center">
-  <a href="https://github.com/Arjunsingh-7"><img src="./assets/badge-github.svg" height="34" alt="GitHub" /></a>
-  <!-- Add your email to show a Hire me badge:
-  <a href="mailto:you@example.com"><img src="./assets/badge-hire.svg" height="34" alt="Hire me" /></a>
-  -->
+  <a href="https://github.com/Arjunsingh-7"><img src="./Assets/badge-github.svg" height="34" alt="GitHub" /></a>
 </p>
 
 ## The idea behind the work
 
-<img src="./assets/about.svg" width="100%" alt="About Arjun: full-stack AI products, voice agents, legal tech, CRMs and WhatsApp automation. Based in Gurugram." />
+<img src="./Assets/about.svg" width="100%" alt="About Arjun: full-stack AI products, voice agents, legal tech, CRMs and WhatsApp automation. Based in Gurugram." />
 
 ## Case studies
 
-<a href="https://github.com/Arjunsingh-7?tab=repositories"><img src="./assets/projects.svg" width="100%" alt="Featured projects: VoiceCallingAgent, Real-Time-Vakil-Ai, WaBridge, SWC, CRM-TaskFlow, Smart-Waste-Management-System" /></a>
+<a href="https://github.com/Arjunsingh-7?tab=repositories"><img src="./Assets/projects.svg" width="100%" alt="Featured projects" /></a>
 
 <p align="center">
   <a href="https://github.com/Arjunsingh-7/VoiceCallingAgent">VoiceCallingAgent</a> ·
@@ -28,16 +25,16 @@
 
 ## Creative toolkit
 
-<img src="./assets/stack.svg" width="100%" alt="Tools: TypeScript, JavaScript, Java, Python, React, Next.js, Node.js, Spring Boot, PostgreSQL, MySQL, Docker, WebRTC, REST APIs, Gemini API, Claude API, HTML, CSS" />
+<img src="./Assets/stack.svg" width="100%" alt="Tools I use" />
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/languages.svg" width="100%" alt="Languages: TypeScript 68.6%, JavaScript 18.3%, Java 9.8%" /></td>
-    <td width="50%"><img src="./assets/streak.svg" width="100%" alt="239 contributions in the last year" /></td>
+    <td width="50%"><img src="./Assets/languages.svg" width="100%" alt="Languages" /></td>
+    <td width="50%"><img src="./Assets/streak.svg" width="100%" alt="Contribution streak" /></td>
   </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./Assets/divider.svg" width="100%" alt="" />
 
 ## Make something memorable
 
