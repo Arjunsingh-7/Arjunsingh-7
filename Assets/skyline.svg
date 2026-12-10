@@ -15,8 +15,8 @@
 text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
 .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
-.sk2-b{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);animation:sk2-rise 1.1s cubic-bezier(.2,1.1,.3,1) forwards}
-@keyframes sk2-rise{to{transform:scaleY(1)}}
+.sk2-b{transform-box:fill-box;transform-origin:50% 100%;animation:sk2-rise 1.1s cubic-bezier(.2,1.1,.3,1) both}
+@keyframes sk2-rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
 .sk2-w{animation:sk2-tw 5s steps(1) infinite}@keyframes sk2-tw{0%,70%,100%{opacity:1}72%,90%{opacity:.1}}
 .sk2-star{animation:sk2-st 4s ease-in-out infinite}@keyframes sk2-st{50%{opacity:.15}}
 .sk2-sign{animation:sk2-flick 7s linear infinite}
@@ -28,7 +28,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 .sk2-beacon{animation:sk2-blink 1.4s steps(1) infinite}@keyframes sk2-blink{50%{opacity:.15}}
 .sk2-car{animation:sk2-fly 14s linear infinite}@keyframes sk2-fly{from{transform:translateX(-60px)}to{transform:translateX(920px)}}
 .sk2-rip{animation:sk2-ripple 4s ease-in-out infinite}@keyframes sk2-ripple{50%{transform:translateX(14px);opacity:.25}}
-.sk2-fade{opacity:0;animation:sk2-in 1s ease forwards}@keyframes sk2-in{to{opacity:1}}
+.sk2-fade{animation:sk2-in 1s ease both}@keyframes sk2-in{from{opacity:0}to{opacity:1}}
 </style>
 <rect width="860" height="440" rx="14" fill="#0a0014"/>
 <g clip-path="url(#sk2-clip)">

@@ -10,7 +10,7 @@
 text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
 .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
-.ab-in{opacity:0;animation:ab-up .6s ease forwards}@keyframes ab-up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.ab-in{animation:ab-up .6s ease both}@keyframes ab-up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .ab-dot{animation:ab-p 1.6s ease-in-out infinite}@keyframes ab-p{50%{opacity:.3}}
 </style>
 <rect width="860" height="236" rx="14" fill="url(#ab-bg)"/>
